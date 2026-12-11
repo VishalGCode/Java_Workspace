@@ -1,0 +1,7 @@
+package predicatecheck;
+
+public class test {
+	Predicate<String> p=s->(s.length()>3);
+	System.out.println(p.test("rvkb"));
+	System.out.println(p.test("rk"));
+}

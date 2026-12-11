@@ -1,0 +1,16 @@
+package java_New;
+import java.util.*;
+import java.util.function.Predicate;
+
+public class q2 {
+    public static void main(String[] args) {
+
+        Predicate<Collection<?>> p = c -> c.isEmpty();
+
+        List<Integer> list1 = new ArrayList<>();
+        List<Integer> list2 = Arrays.asList(1, 2, 3);
+
+        System.out.println(p.test(list1)); // true
+        System.out.println(p.test(list2)); // false
+    }
+}

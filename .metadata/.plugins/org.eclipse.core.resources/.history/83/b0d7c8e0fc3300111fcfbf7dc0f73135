@@ -1,0 +1,10 @@
+package predicatecheck;
+
+public boolean test(integer I) {
+	if(I>10) {
+		return true;
+	}
+	else {
+		return false;
+	}
+}
